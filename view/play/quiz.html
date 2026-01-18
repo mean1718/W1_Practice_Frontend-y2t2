@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Quiz - Play</title>
+    <link rel="stylesheet" href="../../CSS/style.css" />
+    <script defer src="quiz.js"></script>
+  </head>
+
+  <body class="play-page">
+    <nav>
+      <div class="nav-left">
+        <h3>🪟 Quiz App</h3>
+      </div>
+      <div class="nav-right">
+        <a href="../../home.html" class="nav-btn">Home</a>
+        <a href="../edit/edit.html" class="nav-btn">Edit Quiz</a>
+      </div>
+    </nav>
+    <main>
+      <div id="start">Start Quiz!</div>
+
+      <div id="quiz">
+        <div id="question"></div>
+
+        <div id="progress-container">
+          <div class="progress-fill">
+            <span class="progress-text"></span>
+          </div>
+        </div>
+        <div id="choices">
+          <div class="choice" id="A" onclick="onPlayerSubmit('A')"></div>
+          <div class="choice" id="B" onclick="onPlayerSubmit('B')"></div>
+          <div class="choice" id="C" onclick="onPlayerSubmit('C')"></div>
+          <div class="choice" id="D" onclick="onPlayerSubmit('D')"></div>
+        </div>
+      </div>
+
+      <div id="scoreContainer"></div>
+    </main>
+  </body>
+</html>

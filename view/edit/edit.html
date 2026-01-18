@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz - Edit</title>
+    <link rel="stylesheet" href="../../CSS/style.css" />
+    <script defer src="edit.js"></script>
+  </head>
+
+  <body class="edit-page">
+    <nav>
+      <div class="nav-left">
+        <h3>🪟 Quiz App</h3>
+      </div>
+      <div class="nav-right">
+        <a href="../../home.html" class="nav-btn">Home</a>
+        <a href="../play/quiz.html" class="nav-btn">Play Quiz</a>
+      </div>
+    </nav>
+
+    <div id="edition-view">
+      <div class="container">
+        <div class="top-bar">
+          <button class="add-btn" onclick="openEditDialog()">
+            + Add Question
+          </button>
+        </div>
+        <div id="questions-list"></div>
+      </div>
+    </div>
+
+    <!-- Modal -->
+    <div id="question-dialog" class="modal hidden">
+      <div class="modal-box">
+        <header id="dialog-title">Create new question</header>
+        <div class="modal-body">
+          <label>Question Title</label>
+          <input
+            type="text"
+            id="edit-title"
+            placeholder="Enter question title"
+          />
+
+          <label>Answers (Click input for correct)</label>
+          <div class="bonus-inputs">
+            <input
+              type="text"
+              id="edit-A"
+              placeholder="Answer A"
+              onclick="setCorrect('A')"
+            />
+            <input
+              type="text"
+              id="edit-B"
+              placeholder="Answer B"
+              onclick="setCorrect('B')"
+            />
+            <input
+              type="text"
+              id="edit-C"
+              placeholder="Answer C"
+              onclick="setCorrect('C')"
+            />
+            <input
+              type="text"
+              id="edit-D"
+              placeholder="Answer D"
+              onclick="setCorrect('D')"
+            />
+          </div>
+          <input type="hidden" id="edit-correct" />
+        </div>
+        <div class="modal-actions">
+          <button class="cancel" onclick="hide(dom_dialog)">Cancel</button>
+          <button id="save-question-btn" class="save">Save</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
